@@ -90,9 +90,13 @@ CREATE TABLE IF NOT EXISTS document_chunks (
 Create a `.env` file in the root directory:
 
 ```env
-PORT=3000
-DATABASE_URL=postgresql://postgres:your_password@localhost:5432/docquery_db
 GEMINI_API_KEY=your_google_gemini_api_key
+PORT=3000
+DB_USER=postgres
+DB_PASSWORD=your_password
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=docquery_db
 ```
 
 ### 5. Run the Application
